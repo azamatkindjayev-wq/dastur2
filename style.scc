@@ -1,0 +1,305 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#111827;
+  border-bottom:1px solid #1e293b;
+}
+
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  width:50px;
+  height:50px;
+  border-radius:12px;
+  background:#3b82f6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  font-size:20px;
+}
+
+.navbar{
+  display:flex;
+  gap:20px;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:white;
+}
+
+.page{
+  padding:40px;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.badge{
+  background:#2563eb;
+  padding:8px 14px;
+  border-radius:20px;
+  display:inline-block;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+.progress{
+  width:100%;
+  height:10px;
+  background:#1e293b;
+  border-radius:20px;
+  overflow:hidden;
+  margin:20px 0;
+}
+
+.progress-fill{
+  width:25%;
+  height:100%;
+  background:#3b82f6;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.btn{
+  padding:12px 20px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:#1e293b;
+  color:white;
+}
+
+.primary{
+  background:#2563eb;
+}
+
+.phone{
+  width:300px;
+  height:400px;
+  background:#1e293b;
+  border-radius:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.circle{
+  width:150px;
+  height:150px;
+  background:#2563eb;
+  border-radius:50%;
+}
+
+.section-title{
+  margin:60px 0 20px;
+}
+
+.unit-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#111827;
+  padding:25px;
+  border-radius:20px;
+}
+
+.card-badge{
+  background:#2563eb;
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:13px;
+}
+
+.gray{
+  background:gray;
+}
+
+.card h3{
+  margin:20px 0 10px;
+}
+
+.small{
+  padding:8px 15px;
+  margin-top:20px;
+}
+
+.page-header{
+  margin-bottom:30px;
+}
+
+.lesson-list{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.lesson-item{
+  background:#111827;
+  padding:20px;
+  border-radius:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.done{
+  border-left:5px solid:#22c55e;
+}
+
+.current{
+  border-left:5px solid:#2563eb;
+}
+
+.lesson-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.lesson-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.video-card{
+  margin:30px 0;
+  background:#111827;
+  padding:20px;
+  border-radius:20px;
+}
+
+.video{
+  width:100%;
+  border-radius:15px;
+}
+
+.video-text{
+  margin-top:10px;
+  color:#94a3b8;
+}
+
+.content-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.content-card{
+  background:#111827;
+  padding:20px;
+  border-radius:20px;
+}
+
+.content-card h2{
+  margin-bottom:15px;
+}
+
+.phrase{
+  margin-bottom:20px;
+}
+
+.content-card ul{
+  padding-left:20px;
+}
+
+.content-card li{
+  margin-bottom:10px;
+}
+
+.profile-card{
+  max-width:700px;
+  margin:auto;
+  background:#111827;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.avatar{
+  width:100px;
+  height:100px;
+  background:#2563eb;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:35px;
+  margin:0 auto 20px;
+}
+
+.profile-progress{
+  margin:30px 0;
+}
+
+.profile-fill{
+  width:25%;
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.stat-box{
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+  width:150px;
+}
+
+@media(max-width:768px){
+
+  .topbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .lesson-top{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+}
